@@ -1,0 +1,48 @@
+<androidx.appcompat.widget.Toolbar  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/actionbarT"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    android:layout_alignParentBottom="true"
+    android:layout_gravity="bottom"
+    android:background="@color/design_default_color_primary"
+    app:layout_scrollFlags="scroll|enterAlways"
+    app:theme="@style/Base.Theme.AppCompat.CompactMenu" >
+
+    <LinearLayout
+        android:id="@+id/toolbarmenucontainer"
+        android:layout_width="match_parent"
+        android:weightSum="3"
+        android:layout_margin="10dp"
+        android:layout_height="match_parent"
+        android:orientation="horizontal" >
+
+        <ImageButton
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            android:onClick="previousChapter"
+            android:scaleType="fitCenter"
+            android:layout_weight = "1"
+            android:src="@drawable/ic_action_prev" />
+
+        <ImageButton
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            android:onClick="backToListChapter"
+            android:scaleType="fitCenter"
+            android:layout_weight = "1"
+            android:src="@drawable/ic_action_chapter_list" />
+
+        <ImageButton
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            android:onClick="nextChapter"
+            android:scaleType="fitCenter"
+            android:layout_weight = "1"
+            android:src="@drawable/ic_action_next" />
+    </LinearLayout>
+
+</androidx.appcompat.widget.Toolbar>

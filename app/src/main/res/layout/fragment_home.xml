@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fragmentHome"
+    android:tag="fragmentHome"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:focusableInTouchMode="true"
+    tools:context=".HomeFragment">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+    <!-- TODO: Update blank fragment layout -->
+    <SearchView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:id="@+id/txt_search"
+        android:iconifiedByDefault="false"
+        android:searchHintIcon="@null"
+        android:queryHint="Search..."
+        android:focusable="false"
+        android:queryBackground="@android:color/transparent"
+        android:closeIcon="@drawable/ic_action_clear"
+        android:searchIcon="@drawable/ic_action_search"
+        android:background="@drawable/search_background"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/grid_list_komik"
+                android:layout_marginTop="12dp"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="1dp"
+                android:horizontalSpacing="4dp"
+                android:verticalSpacing="4dp" />
+    </LinearLayout>
+</FrameLayout>

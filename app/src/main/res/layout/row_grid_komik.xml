@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:elevation="5dp"
+    app:cardElevation="5dp"
+    app:cardCornerRadius="4dp"
+    android:layout_margin="2dp"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/image_main_komik"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@mipmap/ic_launcher"
+            android:scaleType="fitXY"/>
+        <TextView
+            android:id="@+id/txt_main_komik_tittle"
+            android:layout_below="@+id/image_main_komik"
+            android:layout_marginTop="5dp"
+            android:textAlignment="center"
+            android:layout_marginBottom="5dp"
+            android:layout_centerHorizontal="true"
+            android:layout_width="wrap_content"
+            android:layout_height="55dp"
+            android:ellipsize="end"
+            android:maxLines="3"
+            android:text="sampasda asdasd asd a s d a s asdasdasd  asdasdasd asdasdasdasdasdasd asdasdasdas  asdasdas dasd asdas asdasdasdasddasdasdasdasdadasdasasdasdasdasdasdasdasdasdasdasdasdasdle"/>
+        <RelativeLayout
+            android:id="@+id/rl_detail_komik_last_read"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_below="@+id/txt_main_komik_tittle"
+            >
+
+            <TextView
+                android:id="@+id/txt_main_komik_lastChapterReaded"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:textSize="12dp"
+                android:text="Last Ch " />
+
+            <TextView
+                android:id="@+id/txt_main_komik_lastUpdatedRead"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="5dp"
+                android:textSize="12dp"
+                android:text="-" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/rl_detail_komik"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_below="@+id/rl_detail_komik_last_read"
+            >
+
+            <TextView
+                android:id="@+id/txt_main_komik_lastChapter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:textSize="10dp"
+                android:text="Ch test" />
+
+            <TextView
+                android:id="@+id/txt_main_komik_lastUpdated"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="5dp"
+                android:textSize="10dp"
+                android:text="Updated test" />
+        </RelativeLayout>
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

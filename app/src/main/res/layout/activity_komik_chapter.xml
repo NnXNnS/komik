@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".KomikChapterActivity"
+    android:orientation="vertical">
+    <include
+        android:id="@+id/xml_toolbar_detail"
+        layout="@layout/toolbar_main"/>
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/xml_toolbar_detail"
+        android:layout_above="@+id/xml_bottombar_detail"
+        >
+    <com.ic.komik.helper.PinchRecyclerView
+        android:id="@+id/grid_list_chapter_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="1dp"
+        android:horizontalSpacing="4dp"
+        android:verticalSpacing="4dp" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/scroll_down_btn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginRight="15dp"
+            android:layout_marginBottom="15dp"
+            android:clickable="true"
+            android:src="@drawable/ic_action_bottom"
+            app:fabSize="auto" />
+    </FrameLayout>
+    <include
+        android:id="@+id/xml_bottombar_detail"
+        layout="@layout/bottombar_chapter"/>
+
+</RelativeLayout>
