@@ -109,4 +109,14 @@ class Skraper {
             loadingDialog.setText(loadingDialog.loadingPercent,String.format("%.2f", percentage)+"%")
         }
     }
+    fun getNewUrl():String{
+        var checkUrl="https://www.google.com/search?q=komikindo"
+        Log.d("check url",checkUrl)
+        val document = Jsoup.connect(checkUrl)
+            .userAgent("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/33.0.1750.152 Safari/537.36")
+            .get()
+        var listLink = document.body().text()
+        Log.d("JSoup",listLink)
+        return "test"
+    }
 }

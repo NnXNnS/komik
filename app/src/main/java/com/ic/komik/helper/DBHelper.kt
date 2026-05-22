@@ -354,7 +354,8 @@ class DBHelper (context: Context, factory: SQLiteDatabase.CursorFactory?) :
         // below code returns a cursor to
         // read data from the database
         var komik=Komik()
-        var res =db.rawQuery("SELECT * FROM " + TABEL_KOMIK  + " WHERE "+ KOMIK_NAME+"='"+komikName+"'", null)
+        var que="SELECT * FROM " + TABEL_KOMIK  + " WHERE "+ KOMIK_NAME+"=?"
+        var res =db.rawQuery(que,arrayOf(komikName))
         res.moveToFirst();
         while(res.isAfterLast() == false) {
             komik.komikName=res.getString(res.getColumnIndex(DBHelper.KOMIK_NAME))

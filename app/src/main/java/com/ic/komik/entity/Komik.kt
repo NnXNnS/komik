@@ -31,7 +31,7 @@ class Komik{
     fun getDataFromUrl(loadingDialog: LoadingDialog) {
         val document =  Jsoup.connect(komikUrl).get()
         komikImgDetail=document.getElementsByClass("thumb").select("img").first().absUrl("src")
-        var listChapter=document.getElementsByClass("bxcl  scrolling").select("li")
+        var listChapter=document.getElementsByClass("bxcl scrolling").select("li")
         Log.d("CChapter Detail ImgDetail",komikImgDetail)
         getData(listChapter,loadingDialog)
     }
